@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "@fontsource-variable/plus-jakarta-sans";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Brand: deep forest green with a fresh lime accent on warm cream */
+  --color-forest-50: #f0f7f2;
+  --color-forest-100: #dcefe2;
+  --color-forest-200: #b9dfc6;
+  --color-forest-300: #8cc8a3;
+  --color-forest-400: #58a97a;
+  --color-forest-500: #358c5c;
+  --color-forest-600: #247048;
+  --color-forest-700: #1d5a3b;
+  --color-forest-800: #184831;
+  --color-forest-900: #133b29;
+  --color-forest-950: #0a2117;
+
+  --color-lime-accent: #d4f36b;
+  --color-cream: #f5f4ee;
+
+  --shadow-card: 0 1px 2px rgb(16 40 28 / 0.04), 0 4px 16px -4px rgb(16 40 28 / 0.06);
+  --shadow-lift: 0 2px 4px rgb(16 40 28 / 0.05), 0 16px 32px -12px rgb(16 40 28 / 0.18);
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  @apply bg-cream font-sans text-stone-900 antialiased;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.recharts-wrapper *:focus {
+  outline: none;
+}
+
+/* Gentle entrance for page content */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.animate-rise {
+  animation: rise 0.35s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-rise { animation: none; }
+}
